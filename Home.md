@@ -181,20 +181,20 @@ NFZ-8 – Sustav će omogućiti pristup privatnim podacima gostiju samo vlasnici
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva
 
 # 5. SKICE ZASLONA
-![Login](https://github.com/foivz/pi22-zadace-davidkajzogaj/blob/a5c3c6ddfab48224719fd9ffbc24f30b654bcf72/Documentation/1Login.png)
+![Login](https://github.com/dkajzogaj/C-with-SQL/blob/18b62916dd8e9f9ee115be8c7fc73d9ebc68d5be/Documentation/1Login.png)
 
-![Rezervacija](https://github.com/foivz/pi22-zadace-davidkajzogaj/blob/a5c3c6ddfab48224719fd9ffbc24f30b654bcf72/Documentation/2Rezervacija.png)
+![Rezervacija](https://github.com/dkajzogaj/C-with-SQL/blob/18b62916dd8e9f9ee115be8c7fc73d9ebc68d5be/Documentation/2Rezervacija.png)
 
-![Račun](https://github.com/foivz/pi22-zadace-davidkajzogaj/blob/a5c3c6ddfab48224719fd9ffbc24f30b654bcf72/Documentation/3Ra%C4%8Dun.png)
+![Račun](https://github.com/dkajzogaj/C-with-SQL/blob/18b62916dd8e9f9ee115be8c7fc73d9ebc68d5be/Documentation/3Ra%C4%8Dun.png)
 
-![Promjena rezervacije ](https://github.com/foivz/pi22-zadace-davidkajzogaj/blob/a5c3c6ddfab48224719fd9ffbc24f30b654bcf72/Documentation/4Promjena%20rezervacije.png)
+![Promjena rezervacije ](https://github.com/dkajzogaj/C-with-SQL/blob/18b62916dd8e9f9ee115be8c7fc73d9ebc68d5be/Documentation/4Promjena%20rezervacije.png)
 
-![Izvještaj](https://github.com/foivz/pi22-zadace-davidkajzogaj/blob/a5c3c6ddfab48224719fd9ffbc24f30b654bcf72/Documentation/5Izvje%C5%A1taj.png)
+![Izvještaj](https://github.com/dkajzogaj/C-with-SQL/blob/18b62916dd8e9f9ee115be8c7fc73d9ebc68d5be/Documentation/5Izvje%C5%A1taj.png)
 
-![Pretraga smještaja ](https://github.com/foivz/pi22-zadace-davidkajzogaj/blob/a5c3c6ddfab48224719fd9ffbc24f30b654bcf72/Documentation/6PretragaSmje%C5%A1taja.png)
+![Pretraga smještaja ](https://github.com/dkajzogaj/C-with-SQL/blob/18b62916dd8e9f9ee115be8c7fc73d9ebc68d5be/Documentation/6PretragaSmje%C5%A1taja.png)
 
-![Popis rezervacija](https://github.com/foivz/pi22-zadace-davidkajzogaj/blob/a5c3c6ddfab48224719fd9ffbc24f30b654bcf72/Documentation/7PopisRezervacija.png)
+![Popis rezervacija](https://github.com/dkajzogaj/C-with-SQL/blob/18b62916dd8e9f9ee115be8c7fc73d9ebc68d5be/Documentation/7PopisRezervacija.png)
 
-![Popis gostiju](https://github.com/foivz/pi22-zadace-davidkajzogaj/blob/a5c3c6ddfab48224719fd9ffbc24f30b654bcf72/Documentation/8PopisGostiju.png)
+![Popis gostiju](https://github.com/dkajzogaj/C-with-SQL/blob/18b62916dd8e9f9ee115be8c7fc73d9ebc68d5be/Documentation/8PopisGostiju.png)
 
-![Statistika ](https://github.com/foivz/pi22-zadace-davidkajzogaj/blob/a5c3c6ddfab48224719fd9ffbc24f30b654bcf72/Documentation/9Statistika.png)
+![Statistika ](https://github.com/dkajzogaj/C-with-SQL/blob/18b62916dd8e9f9ee115be8c7fc73d9ebc68d5be/Documentation/9Statistika.png)
